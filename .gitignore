@@ -1,0 +1,16 @@
+# KiCad temporary & backup files
+*.lck
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+fp-info-cache
+
+# Proteus temporary & backup files
+*.workspace
+Project Backups/
+Last Loaded *.DBK
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
